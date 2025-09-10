@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo  Gallary</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            background: #f9f9f9;
+        }
+
+        .Gallary {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+        }
+
+        .Gallary img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0,0, 1) ;
+        }
+
+        @media (max-width:600px) {
+            .Gallary{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Photo Gallary</h2>
+    <div class="Gallary">
+        <img src="IMG-20250301-WA0020.jpg" alt="pic1">
+        <img src="IMG-20250301-WA0025-01.jpg" alt="pic2">
+        <img src="IMG_20250522_145631942_HDR_AE.jpg" alt="pic3">
+        <img src="IMG_20250522_145636161_HDR_AE.jpg" alt="pic4">
+        <img src="IMG_20250522_145656653_HDR_AE.jpg" alt="pic5">
+    </div>
+</body>
+</html>

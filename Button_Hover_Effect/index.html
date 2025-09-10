@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Hover</title>
+    <style>
+        body {
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background: #f0f0f0;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            font-size: 18px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover{
+            background: orange;
+            font-size: 20px;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <button  class="btn">Click Here</button>
+</body>
+</html>
